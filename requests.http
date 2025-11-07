@@ -1,0 +1,39 @@
+### Получить все песни
+GET http://localhost:8080/songs
+
+### Получить песню по ID
+GET http://localhost:8080/songs/1
+
+### Добавить песню
+POST http://localhost:8080/songs
+Content-Type: application/json
+
+{
+  "title": "Shape of You",
+  "artist": "Ed Sheeran",
+  "genre": "Pop"
+}
+
+### Добавить ещё одну песню
+POST http://localhost:8080/songs
+Content-Type: application/json
+
+{
+  "title": "Blinding Lights",
+  "artist": "The Weeknd",
+  "genre": "Synthwave"
+}
+
+### Обновить песню с ID = 1
+PUT http://localhost:8080/songs/1
+Content-Type: application/json
+
+{
+  "title": "Perfect",
+  "artist": "Ed Sheeran",
+  "genre": "Romantic"
+}
+
+### Удалить песню с ID = 1
+DELETE http://localhost:8080/songs/1
+
